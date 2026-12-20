@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kravisblan.github.io/sitemap.xml
